@@ -1,0 +1,172 @@
+{
+ "design": {
+  "n_per_group": 24,
+  "eccentricities_mm": [
+   0.3,
+   0.6,
+   0.9
+  ],
+  "visits_years": [
+   0,
+   1,
+   2
+  ],
+  "roi_um": 64.0
+ },
+ "validity": {
+  "n_images": 576,
+  "n_ungradable": 6,
+  "density_abs_err_pct_gradable": 0.9383412563816543,
+  "density_icc_ai_vs_truth": 0.9995050227405813,
+  "density_abs_err_pct_flagged_ungradable": 2.937286025521319
+ },
+ "density_pct_change_per_year_rp": -8.793143500645018,
+ "density_cor_pct": 5.892793654382733,
+ "structure_function_spearman_rp": 0.6592265830602141,
+ "biomarkers": [
+  {
+   "metric": "density",
+   "label": "Cone density (cells/mm\u00b2)",
+   "baseline_diff": -0.3702733006730667,
+   "baseline_p": 1.6579245764316708e-29,
+   "rp_change_per_year": -0.09204011081976889,
+   "rp_change_ci": [
+    -0.10212565705479723,
+    -0.08195456458474054
+   ],
+   "control_change_per_year": -0.0009459229974681168,
+   "slope_diff_p": 8.60977105854382e-37,
+   "within_sd": 0.020670402785003927,
+   "cor": 0.05725701571446088,
+   "icc": 0.9982093383929102,
+   "responsiveness": 4.4527487817771325,
+   "years_to_exceed_cor": 0.6220876442291604
+  },
+  {
+   "metric": "icd_um",
+   "label": "Inter-cell distance (\u00b5m)",
+   "baseline_diff": 1.2041683401245702,
+   "baseline_p": 3.920927966343451e-14,
+   "rp_change_per_year": 0.24511572442815294,
+   "rp_change_ci": [
+    0.186137510031138,
+    0.3040939388251679
+   ],
+   "control_change_per_year": 0.0004965678241457097,
+   "slope_diff_p": 5.930397865016617e-09,
+   "within_sd": 0.08842923902070589,
+   "cor": 0.24494899208735532,
+   "icc": 0.9972434136346915,
+   "responsiveness": 2.7718854888116655,
+   "years_to_exceed_cor": 0.9993197811311918
+  },
+  {
+   "metric": "nnri",
+   "label": "NND regularity index",
+   "baseline_diff": -4.751843555503326,
+   "baseline_p": 6.0048121243571e-21,
+   "rp_change_per_year": -1.1966660063182646,
+   "rp_change_ci": [
+    -1.4050891813183266,
+    -0.9882428313182026
+   ],
+   "control_change_per_year": 0.033604211213839025,
+   "slope_diff_p": 1.2477477102731705e-16,
+   "within_sd": 1.2501451048603884,
+   "cor": 3.462901940463276,
+   "icc": 0.9039820551529262,
+   "responsiveness": 0.9572216870392047,
+   "years_to_exceed_cor": 2.89379151925394
+  },
+  {
+   "metric": "vdri",
+   "label": "Voronoi area regularity index",
+   "baseline_diff": -10.30071828771138,
+   "baseline_p": 1.9787091892216613e-135,
+   "rp_change_per_year": -0.49742447783139143,
+   "rp_change_ci": [
+    -0.637109898191647,
+    -0.3577390574711358
+   ],
+   "control_change_per_year": 0.1653403052474476,
+   "slope_diff_p": 2.8445275133645777e-11,
+   "within_sd": 0.81417465161092,
+   "cor": 2.2552637849622483,
+   "icc": 0.979910401972833,
+   "responsiveness": 0.6109554956632351,
+   "years_to_exceed_cor": 4.533881796075785
+  },
+  {
+   "metric": "psv",
+   "label": "Six-sided Voronoi cells (%)",
+   "baseline_diff": -40.45557088875089,
+   "baseline_p": 6.83518748388337e-92,
+   "rp_change_per_year": -1.9925017839443344,
+   "rp_change_ci": [
+    -2.9815875455024785,
+    -1.0034160223861903
+   ],
+   "control_change_per_year": 0.23054392332812482,
+   "slope_diff_p": 0.00162601254612034,
+   "within_sd": 3.5934375290121756,
+   "cor": 9.953821955363727,
+   "icc": 0.9780623162378814,
+   "responsiveness": 0.5544834904899729,
+   "years_to_exceed_cor": 4.995640172356208
+  },
+  {
+   "metric": "dim_frac",
+   "label": "Fraction of dim cones",
+   "baseline_diff": 0.08980250829887577,
+   "baseline_p": 1.0915098611338936e-25,
+   "rp_change_per_year": 0.018271272166420816,
+   "rp_change_ci": [
+    0.01147785807279722,
+    0.025064686260044412
+   ],
+   "control_change_per_year": -0.0014832038376805146,
+   "slope_diff_p": 4.6945580601898724e-05,
+   "within_sd": 0.038475346600782175,
+   "cor": 0.10657671008416662,
+   "icc": 0.7039087797450079,
+   "responsiveness": 0.4748825879595682,
+   "years_to_exceed_cor": 5.833020772359502
+  },
+  {
+   "metric": "refl_cv",
+   "label": "Reflectivity heterogeneity (CV)",
+   "baseline_diff": 0.05588002886658828,
+   "baseline_p": 1.0062673833721632e-18,
+   "rp_change_per_year": 0.009846660370348983,
+   "rp_change_ci": [
+    0.004634058484711906,
+    0.015059262255986059
+   ],
+   "control_change_per_year": -0.0002871170845498858,
+   "slope_diff_p": 0.006512647759704589,
+   "within_sd": 0.029329763078912968,
+   "cor": 0.08124344372858892,
+   "icc": 0.6279807378002673,
+   "responsiveness": 0.33572246539653683,
+   "years_to_exceed_cor": 8.25086279742474
+  },
+  {
+   "metric": "nnd_um",
+   "label": "Nearest-neighbour distance (\u00b5m)",
+   "baseline_diff": 0.02257207882749198,
+   "baseline_p": 0.6574481257897916,
+   "rp_change_per_year": 0.004284816445817645,
+   "rp_change_ci": [
+    -0.017514952626898526,
+    0.02608458551853382
+   ],
+   "control_change_per_year": -0.00031278749751044834,
+   "slope_diff_p": 0.7674116203936809,
+   "within_sd": 0.04898013092234251,
+   "cor": 0.13567496265488876,
+   "icc": 0.9978515259217073,
+   "responsiveness": 0.08748070626048708,
+   "years_to_exceed_cor": 31.664124792864666
+  }
+ ]
+}
